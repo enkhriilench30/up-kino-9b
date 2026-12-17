@@ -1,0 +1,168 @@
+<html>
+<head>
+<title>UP КИНО</title>
+<style>
+* {
+box-sizing: border-box;
+}
+body {
+margin: 0;
+padding: 20px;
+background: #F2F4F8;
+font-family: Arial, sans-serif;
+color: #333;
+}
+.container {
+display: grid;
+grid-template-areas:
+"nav header header header"
+"sidebar hero hero hero"
+"sidebar card1 card2 card3"
+"footer footer footer footer";
+grid-template-columns: 1fr 1.35fr 1.35fr 1.35fr;
+gap: 15px;
+max-width: 1200px;
+margin: auto;
+} 
+nav {
+grid-area: nav;
+background: #16B6A5;
+color: white;
+padding: 15px;
+text-align: center;
+border-radius: 12px;
+}
+nav a {
+display: block;
+color: white;
+text-decoration: none;
+padding: 6px;
+font-size: 14px;
+}
+nav a:hover {
+background: #0C9385;
+border-radius: 6px;
+}
+header {
+grid-area: header;
+background: #EF3F63;
+color: white;
+padding: 25px;
+text-align: center;
+border-radius: 12px;
+}
+aside {
+grid-area: sidebar;
+background: #159FDC;
+color: white;
+padding: 20px;
+border-radius: 12px;
+}
+.hero {
+grid-area: hero;
+background: #13B889;
+color: white;
+padding: 20px;
+border-radius: 12px;
+}
+.card1, .card2, .card3 {
+background: #FFC329;
+color: #333;
+padding: 15px;
+border-radius: 12px;
+text-align: center;
+}
+.card1 { grid-area: card1; }
+.card2 { grid-area: card2; }
+.card3 { grid-area: card3; }
+img {
+width: 100%;
+height: 130px;
+object-fit: cover;
+border-radius: 10px;
+}
+h2 {
+text-align: center;
+}
+p {
+line-height: 1.6;
+}
+footer {
+grid-area: footer;
+background: #8658E8;
+color: white;
+text-align: center;
+padding: 22px;
+border-radius: 12px;
+}
+@media (max-width: 700px) {
+.container {
+grid-template-areas:
+"nav nav"
+"header header"
+"sidebar sidebar"
+"hero hero"
+"card1 card2"
+"card3 card3"
+"footer footer";
+grid-template-columns: 1fr 1fr;
+}
+}
+</style>
+</head>
+<body>
+<div class="container">
+<nav>
+<h3>MENU</h3>
+<a href="index.html">Нүүр</a>
+<a href="page2.html">Дүрүүд</a>
+<a href="page3.html">Үйл явдал</a>
+<a href="page4.html">Сургамж</a>
+</nav>
+<header>
+<h1>UP КИНО</h1>
+<p>
+“Up” бол мөрөөдөл, нөхөрлөл, адал явдлын тухай
+өгүүлэх сэтгэл хөдөлгөм анимейшн кино юм.
+Энэ кино 2009 онд үзэгчдийн хүртээл болсон.
+</p>
+</header>
+<aside>
+<h2>КИНОНЫ ТУХАЙ</h2>
+<img src="https://i.pinimg.com/736x/b7/19/40/b7194011e3c10eb91bed97a8df841f38.jpg">
+<p>
+Карл Фредриксен эхнэр Эллитэйгээ хамт очихыг
+мөрөөддөг байсан газраа зорихоор аялалд гардаг.
+</p>
+</aside>
+<div class="hero">
+<h2>МӨРӨӨДЛИЙН АЯЛАЛ</h2>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzWlIx_AYiTB55g3aIKDYmzPxs8Cdklh4CV004L81d51kjsEXP">
+<p>
+Карл олон өнгийн бөмбөлгөөр байшингаа агаарт
+хөөргөн Өмнөд Америкийн Paradise Falls хүрхрээг
+зорьдог. Замдаа Рассел хүүтэй танилцаж, хамтдаа
+гайхалтай адал явдалтай учирна.
+</p>
+</div>
+<div class="card1">
+<h2>КАРЛЫН МӨРӨӨДӨЛ</h2>
+<img src="https://i.redd.it/z3h98733vtne1.jpeg">
+<p>Карл эхнэртэйгээ хамт аялалд гарахыг олон жил мөрөөдсөн.</p>
+</div>
+<div class="card2">
+<h2>НИСДЭГ БАЙШИН</h2>
+<img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT47DvV8mKO8NjC1LHmr-U7wGzTaQe84QcsRVtIY82Dv4XXITKb">
+<p>Олон өнгийн бөмбөлөг Карлын байшинг тэнгэрт хөөргөнө.</p>
+</div>
+<div class="card3">
+<h2>ШИНЭ НӨХӨРЛӨЛ</h2>
+<img src="https://play-lh.googleusercontent.com/VblwCQWwYVU_8k9FrbG0O2X21mZP6v7gN3M8WX4QxXjQLZZhl727tmYYkN407EDeWy9c">
+<p>Расселтэй танилцсанаар Карлын аялал илүү сонирхолтой болно.</p>
+</div>
+<footer>
+UP КИНО | НҮҮР ХУУДАС
+</footer>
+</div>
+</body>
+</html>
